@@ -331,7 +331,7 @@ export default function CloudVaultWorkspace() {
 
           {/* Welcome banner mein user greeting aur session status show kar rahe hain */}
           <div className="welcome-banner">
-            <h2>Hello, Arsh. What can we explore today?</h2>
+            <h2>Hello, What can we explore today?</h2>
             <p>Hybrid RAG active session is synchronized with your vector database.</p>
           </div>
 
