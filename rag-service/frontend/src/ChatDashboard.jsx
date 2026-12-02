@@ -380,7 +380,7 @@ export default function CloudVaultWorkspace() {
 
               {/* User message ke liye user avatar show kar rahe hain */}
               {msg.role === 'user' && (
-                <div className="user-avatar">AW</div>
+                <div className="user-avatar">U</div>
               )}
             </div>
           ))}
